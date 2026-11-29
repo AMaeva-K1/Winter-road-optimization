@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "S3",
+    "secteur": "Outremont",
+    "dist_totale_km": 60.46,
+    "n_camions": 1,
+    "dist_par_camion_km": 60.46,
+    "heures_par_camion": 6.05,
+    "cout_total": 573.15
+  },
+  {
+    "scenario": "S3",
+    "secteur": "Verdun",
+    "dist_totale_km": 89.1,
+    "n_camions": 2,
+    "dist_par_camion_km": 44.55,
+    "heures_par_camion": 4.45,
+    "cout_total": 1107.81
+  },
+  {
+    "scenario": "S3",
+    "secteur": "Anjou",
+    "dist_totale_km": 203.22,
+    "n_camions": 3,
+    "dist_par_camion_km": 67.74,
+    "heures_par_camion": 6.77,
+    "cout_total": 1745.9
+  },
+  {
+    "scenario": "S3",
+    "secteur": "Rivière-des-Prairies",
+    "dist_totale_km": 532.78,
+    "n_camions": 7,
+    "dist_par_camion_km": 76.11,
+    "heures_par_camion": 7.61,
+    "cout_total": 4144.66
+  }
+]

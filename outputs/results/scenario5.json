@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "S5",
+    "secteur": "Outremont",
+    "centroide": {
+      "lat": 45.51674,
+      "lon": -73.60996
+    },
+    "n_aretes_centre": 120,
+    "n_aretes_intermediaire": 120,
+    "n_aretes_peripherie": 122,
+    "dist_zone_centrale_km": 21.0,
+    "dist_zone_intermediaire_km": 20.04,
+    "dist_zone_peripherique_km": 19.42,
+    "dist_totale_km": 60.46,
+    "heures_centre_accessible": 2.1,
+    "heures_intermediaire_accessible": 4.1,
+    "heures_totales": 6.05,
+    "heures_sup": 0,
+    "cout_total": 573.15
+  },
+  {
+    "scenario": "S5",
+    "secteur": "Verdun",
+    "centroide": {
+      "lat": 45.45508,
+      "lon": -73.57531
+    },
+    "n_aretes_centre": 168,
+    "n_aretes_intermediaire": 168,
+    "n_aretes_peripherie": 168,
+    "dist_zone_centrale_km": 35.23,
+    "dist_zone_intermediaire_km": 28.14,
+    "dist_zone_peripherique_km": 25.73,
+    "dist_totale_km": 89.1,
+    "heures_centre_accessible": 3.52,
+    "heures_intermediaire_accessible": 6.34,
+    "heures_totales": 8.91,
+    "heures_sup": 0.91,
+    "cout_total": 607.99
+  },
+  {
+    "scenario": "S5",
+    "secteur": "Anjou",
+    "centroide": {
+      "lat": 45.60725,
+      "lon": -73.56227
+    },
+    "n_aretes_centre": 372,
+    "n_aretes_intermediaire": 372,
+    "n_aretes_peripherie": 372,
+    "dist_zone_centrale_km": 74.81,
+    "dist_zone_intermediaire_km": 65.55,
+    "dist_zone_peripherique_km": 62.87,
+    "dist_totale_km": 203.22,
+    "heures_centre_accessible": 7.48,
+    "heures_intermediaire_accessible": 14.04,
+    "heures_totales": 20.32,
+    "heures_sup": 12.32,
+    "cout_total": 748.37
+  },
+  {
+    "scenario": "S5",
+    "secteur": "Rivière-des-Prairies",
+    "centroide": {
+      "lat": 45.65243,
+      "lon": -73.54124
+    },
+    "n_aretes_centre": 993,
+    "n_aretes_intermediaire": 993,
+    "n_aretes_peripherie": 995,
+    "dist_zone_centrale_km": 187.62,
+    "dist_zone_intermediaire_km": 182.85,
+    "dist_zone_peripherique_km": 162.3,
+    "dist_totale_km": 532.78,
+    "heures_centre_accessible": 18.76,
+    "heures_intermediaire_accessible": 37.05,
+    "heures_totales": 53.28,
+    "heures_sup": 45.28,
+    "cout_total": 1153.72
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "scenario": "S2",
+    "secteur": "Outremont",
+    "seuil_degre": 4,
+    "n_noeuds_essentiels": 78,
+    "dist_phase1_km": 37.56,
+    "dist_phase2_km": 22.89,
+    "dist_totale_km": 60.46,
+    "heures_avant_residuel": 3.76,
+    "heures_totales": 6.05,
+    "heures_sup": 0,
+    "cout_total": 573.15
+  },
+  {
+    "scenario": "S2",
+    "secteur": "Verdun",
+    "seuil_degre": 4,
+    "n_noeuds_essentiels": 138,
+    "dist_phase1_km": 71.12,
+    "dist_phase2_km": 17.98,
+    "dist_totale_km": 89.1,
+    "heures_avant_residuel": 7.11,
+    "heures_totales": 8.91,
+    "heures_sup": 0.91,
+    "cout_total": 607.99
+  },
+  {
+    "scenario": "S2",
+    "secteur": "Anjou",
+    "seuil_degre": 4,
+    "n_noeuds_essentiels": 187,
+    "dist_phase1_km": 90.24,
+    "dist_phase2_km": 112.99,
+    "dist_totale_km": 203.22,
+    "heures_avant_residuel": 9.02,
+    "heures_totales": 20.32,
+    "heures_sup": 12.32,
+    "cout_total": 748.37
+  },
+  {
+    "scenario": "S2",
+    "secteur": "Rivière-des-Prairies",
+    "seuil_degre": 4,
+    "n_noeuds_essentiels": 550,
+    "dist_phase1_km": 273.54,
+    "dist_phase2_km": 259.24,
+    "dist_totale_km": 532.78,
+    "heures_avant_residuel": 27.35,
+    "heures_totales": 53.28,
+    "heures_sup": 45.28,
+    "cout_total": 1153.72
+  }
+]

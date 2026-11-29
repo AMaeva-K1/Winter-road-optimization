@@ -1,0 +1,62 @@
+[
+  {
+    "secteur": "Outremont",
+    "dist_reelle_km": 44.25252134986185,
+    "dist_doublage_km": 16.205807450692806,
+    "dist_totale_km": 60.45832880055465,
+    "noeuds_impairs": 134,
+    "distance_km": 60.46,
+    "heures": 6.05,
+    "heures_sup": 0,
+    "cout_fixe": 500.0,
+    "cout_km": 66.5,
+    "cout_horaire": 6.65,
+    "cout_total": 573.15,
+    "n_camions": 1
+  },
+  {
+    "secteur": "Verdun",
+    "dist_reelle_km": 73.00592316943974,
+    "dist_doublage_km": 16.089668215824613,
+    "dist_totale_km": 89.09559138526436,
+    "noeuds_impairs": 152,
+    "distance_km": 89.1,
+    "heures": 8.91,
+    "heures_sup": 0.91,
+    "cout_fixe": 500.0,
+    "cout_km": 98.01,
+    "cout_horaire": 9.98,
+    "cout_total": 607.99,
+    "n_camions": 1
+  },
+  {
+    "secteur": "Anjou",
+    "dist_reelle_km": 154.24204016763213,
+    "dist_doublage_km": 48.98238694965212,
+    "dist_totale_km": 203.22442711728425,
+    "noeuds_impairs": 484,
+    "distance_km": 203.22,
+    "heures": 20.32,
+    "heures_sup": 12.32,
+    "cout_fixe": 500.0,
+    "cout_km": 223.55,
+    "cout_horaire": 24.82,
+    "cout_total": 748.37,
+    "n_camions": 1
+  },
+  {
+    "secteur": "Rivière-des-Prairies",
+    "dist_reelle_km": 415.8871385312634,
+    "dist_doublage_km": 116.89279229258518,
+    "dist_totale_km": 532.7799308238486,
+    "noeuds_impairs": 1232,
+    "distance_km": 532.78,
+    "heures": 53.28,
+    "heures_sup": 45.28,
+    "cout_fixe": 500.0,
+    "cout_km": 586.06,
+    "cout_horaire": 67.66,
+    "cout_total": 1153.72,
+    "n_camions": 1
+  }
+]
